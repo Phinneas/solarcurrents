@@ -1,7 +1,9 @@
 ---
-title: "Trapped in a Solar Lease? Your Actual Options, Ranked by Cost"
-description: "Every solar lease exit guide lists the same four options. Almost none tells you what they actually cost. Here they are, ranked cheapest to most expensive."
+title: "How to Get Out of a Solar Lease: Every Option, Ranked by Cost"
+description: "How to get out of a solar lease: cancel, transfer, buy out, keep paying, challenge or stop paying. What each exit actually costs, ranked cheapest to most expensive."
 faqs:
+  - question: "How do I get out of a solar lease?"
+    answer: "There are six ways out: cancel in the cooling-off window, transfer the lease to a home buyer, keep paying, buy it out, challenge the contract, or stop paying. Cancelling in the window is free. A transfer costs little. A buyout costs real money but is often negotiable. Stopping payments is the most expensive."
   - question: "Can I cancel a solar lease for free?"
     answer: "Only inside the cooling-off window. Under the FTC Cooling-Off Rule you have three business days to cancel a contract signed at home, with a full refund. Once the system is installed, the free exit is gone."
   - question: "Can I transfer a solar lease to a home buyer?"
@@ -9,7 +11,7 @@ faqs:
   - question: "How much does it cost to buy out a solar lease?"
     answer: "Early buyouts in the first five years commonly run $15,000-$40,000 depending on system size and remaining term. The valuation method is often chosen by the lessor, so get the exact figure in writing."
 publishDate: "8 September 2026"
-updatedDate: "8 September 2026"
+updatedDate: "5 December 2026"
 coverImage:
   src: "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=2000"
   width: 2000
@@ -17,6 +19,8 @@ coverImage:
   alt: "Rooftop solar panels on a suburban house with a contract and pen resting on a porch table"
 tags: ["solar leases", "solar financing", "solar contracts", "selling a home with solar"]
 ---
+
+There are six ways to get out of a solar lease, and the cheapest one depends on where you are in the contract. Cancelling inside the cooling-off window is free. A transfer to a home buyer costs little. A buyout costs real money but is often negotiable. Stopping payments costs the most.
 
 Every solar lease exit guide lists the same four options: cancel in the cooling-off window, transfer the lease, buy it out, or [fight the contract in court](/posts/what-to-do-when-your-solar-installer-goes-dark/). What almost none of them do is put a number next to each one. That's the actual decision you're making — not "which option exists" but "which one costs the least given where I am in the contract right now." Here they are, ranked cheapest to most expensive, with the real numbers and the catch attached to each.
 
@@ -42,7 +46,7 @@ Run the actual math before assuming "just keep paying" is the cheap option: take
 
 [Buyout pricing](/posts/how-to-read-a-solar-proposal-line-by-line/) usually comes from one of two methods, and your contract may specify which applies, or let the lessor pick whichever is higher. The **cost approach** values the system at its depreciated hardware value — often low, since used panels and inverters don't hold value well. The **income approach** — which most solar companies default to — values the system on the net present value of the electricity it's projected to generate over its remaining life; because retail electricity rates have climbed, this number often runs high even on a mid-life system. Some contracts specify a fixed buyout schedule instead — for example, $18,000 at year 7, dropping to $14,000 at year 10, $8,000 at year 15 — which is more predictable but not necessarily cheaper.
 
-Early buyouts, in the first five years of a lease, commonly run $15,000 to $40,000 depending on system size and remaining term. Ask your lessor in writing which valuation method applies to your contract and get the exact figure — don't accept a verbal estimate. If the number seems inflated relative to a comparable new install in your area, that's a legitimate point to push back on, especially if your contract allows an independent appraisal.
+Early buyouts, in the first five years of a lease, commonly run $15,000 to $40,000 depending on system size and remaining term. My [solar lease buyout guide](/posts/solar-lease-buyout/) shows how to check the quote against your remaining payments. Ask your lessor in writing which valuation method applies to your contract and get the exact figure — don't accept a verbal estimate. If the number seems inflated relative to a comparable new install in your area, that's a legitimate point to push back on, especially if your contract allows an independent appraisal.
 
 ## 5. Challenge the contract legally — free if you win, expensive if you don't
 
@@ -56,4 +60,14 @@ This isn't a real exit option, but it's worth naming because people drift into i
 
 ## The honest bottom line
 
-If you're still inside your cancellation window, take it — today, in writing. If you're selling, price the transfer risk into your listing and start the credit approval process the moment you're under contract, because the timeline is longer than most sellers expect. If you're staying put, run the actual escalator math before assuming the buyout is the expensive option — for many mid-lease homeowners, it's the cheaper one once you add up what's left to pay. And if something about how the lease was sold to you doesn't sit right, get a consumer protection attorney to look at the paperwork before you do anything else — that conversation costs far less than defaulting your way into owing the same amount with worse credit.
+If you're still inside your cancellation window, take it — today, in writing. If you're selling, read [selling a house with leased solar panels](/posts/selling-a-house-with-leased-solar-panels/), price the transfer risk into your listing and start the credit approval process the moment you're under contract, because the timeline is longer than most sellers expect. If you're staying put, run the actual escalator math before assuming the buyout is the expensive option — for many mid-lease homeowners, it's the cheaper one once you add up what's left to pay. And if something about how the lease was sold to you doesn't sit right, get a consumer protection attorney to look at the paperwork before you do anything else — that conversation costs far less than defaulting your way into owing the same amount with worse credit.
+
+## More on solar leases and contracts
+
+This post is part of the [solar leases and contracts guide](/posts/solar-leases-and-contracts/). Related reading:
+
+- [How to read a solar proposal line by line](/posts/how-to-read-a-solar-proposal-line-by-line/)
+- [Solar contract red flags: 12 questions to ask before you sign](/posts/the-12-question-checklist-before-you-sign-a-solar-contract/)
+- [Solar lease buyout: how the price is set](/posts/solar-lease-buyout/)
+- [Selling a house with leased solar panels](/posts/selling-a-house-with-leased-solar-panels/)
+- [What to do when your solar installer goes dark](/posts/what-to-do-when-your-solar-installer-goes-dark/)
