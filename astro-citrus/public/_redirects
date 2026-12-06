@@ -10,3 +10,7 @@
 /series/                       /posts/  301
 /series/*                      /posts/  301
 /posts/grid-reliability-anxiety-marketing-2026/  /posts/best-solar-generators-power-outages/  301
+
+# Orphaned 2025 renters post consolidated into the stronger renters guide (Dec 2026).
+/posts/solar-panels-for-renters/  /posts/best-solar-setups-renters/  301
+/posts/solar-panels-for-renters  /posts/best-solar-setups-renters/  301

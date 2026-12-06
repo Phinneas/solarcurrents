@@ -3,6 +3,7 @@ title: "Solar Panels for Renters"
 description: "Renter-friendly solar that needs no roof or landlord approval: balcony and portable panels, community solar, and what each option really saves."
 publishDate: "6 October 2025"
 updatedDate: "25 October 2025"
+draft: true
 coverImage:
   src: "https://images.unsplash.com/photo-1618347191821-51285853505f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDZ8fHJlbnR8ZW58MHx8fHwxNzU1OTAxNDE2fDA&ixlib=rb-4.1.0&q=80&w=2000"
   width: 2000
