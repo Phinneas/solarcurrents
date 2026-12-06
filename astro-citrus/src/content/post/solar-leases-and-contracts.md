@@ -17,6 +17,7 @@ Read them in order if you're shopping. Jump to the middle if you're already stuc
 
 ## 1. Before you sign
 
+- **[Solar lease vs. buy vs. PPA in 2026](/posts/solar-lease-vs-buy/)**: a 20-year cost comparison after the homeowner tax credit ended, and a test for any lease or PPA quote.
 - **[How to read a solar proposal line by line](/posts/how-to-read-a-solar-proposal-line-by-line/)**: the tax credit line that shouldn't be there anymore, dealer fees, escalation math and degradation fine print.
 - **[Solar contract red flags: 12 questions to ask before you sign](/posts/the-12-question-checklist-before-you-sign-a-solar-contract/)**: cancellation rights, UCC-1 filings, escalators, arbitration and warranty splits.
 - **[Why your solar installer won't tell you to skip the battery](/posts/what-your-solar-installer-wont-tell/)**: how sales pay shapes what gets recommended.

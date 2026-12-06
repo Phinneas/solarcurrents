@@ -75,3 +75,4 @@ This post is part of the [solar leases and contracts guide](/posts/solar-leases-
 - [How to get out of a solar lease](/posts/trapped-in-a-solar-lease-options-ranked-by-cost/)
 - [Solar lease buyout: how the price is set](/posts/solar-lease-buyout/)
 - [Selling a house with leased solar panels](/posts/selling-a-house-with-leased-solar-panels/)
+- [Solar lease vs. buy vs. PPA in 2026](/posts/solar-lease-vs-buy/)
