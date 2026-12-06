@@ -11,18 +11,23 @@ interface PostPathProps {
 }
 
 export const getStaticPaths = (async () => {
-	const postsPerPage = 5;
+	// Archive pages used to hold 5 posts and now hold 20. Old numbered URLs
+	// redirect to the new page that holds the same posts.
+	const legacyPostsPerPage = 5;
+	const postsPerPage = 20;
 	const posts = await getAllPosts();
+	const newPageFor = (oldPage: number) => Math.ceil(((oldPage - 1) * legacyPostsPerPage + 1) / postsPerPage);
+	const archiveUrl = (n: number) => (n <= 1 ? "/posts/" : `/posts/page/${n}/`);
 	const paths: { params: { slug: string }; props: PostPathProps }[] = posts.map((post) => ({
 		params: { slug: post.id },
 		props: { post },
 	}));
 	// Keep legacy numeric pagination URLs (/posts/2/, /posts/3/, ...) redirecting
-	const totalPages = Math.ceil(posts.length / postsPerPage);
-	for (let page = 2; page <= totalPages; page++) {
+	const legacyTotalPages = Math.ceil(posts.length / legacyPostsPerPage);
+	for (let page = 2; page <= legacyTotalPages; page++) {
 		paths.push({
 			params: { slug: String(page) },
-			props: { redirectTo: `/posts/page/${page}/` },
+			props: { redirectTo: archiveUrl(newPageFor(page)) },
 		});
 	}
 	return paths;

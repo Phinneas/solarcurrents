@@ -37,7 +37,7 @@ const socialImageURL = new URL(ogImage ? ogImage : "/social-card.png", Astro.url
 
 {/* Canonical URL */}
 <link href={canonicalURL} rel="canonical" />
-{noindex && <meta name="robots" content="noindex,nofollow" />}
+{noindex && <meta name="robots" content="noindex,follow" />}
 
 {/* Primary Meta Tags */}
 <meta content={siteTitle} name="title" />
