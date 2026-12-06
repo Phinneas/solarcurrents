@@ -10,18 +10,33 @@ import type { GetStaticPaths } from "astro";
 
 export const prerender = true;
 
-const MAX_POSTS_PER_PAGE = 5;
+const MAX_POSTS_PER_PAGE = 20;
 const MAX_TAGS = 20;
 
 export const getStaticPaths = (async () => {
-	const postsPerPage = 5;
+	const postsPerPage = 20;
+	const legacyPostsPerPage = 5;
 	const allPosts = await getAllPosts();
 	const totalPages = Math.ceil(allPosts.length / postsPerPage);
-	// Page 1 is served by /posts/ (index.astro)
-	return Array.from({ length: Math.max(totalPages - 1, 0) }, (_, i) => ({
-		params: { page: String(i + 2) },
-	}));
+	const legacyTotalPages = Math.ceil(allPosts.length / legacyPostsPerPage);
+	// Page 1 is served by /posts/ (index.astro). Page numbers that only existed
+	// at 5 posts per page redirect to the new page holding the same posts.
+	const lastPage = Math.max(totalPages, legacyTotalPages);
+	return Array.from({ length: Math.max(lastPage - 1, 0) }, (_, i) => {
+		const page = i + 2;
+		if (page <= totalPages) return { params: { page: String(page) } };
+		const target = Math.ceil(((page - 1) * legacyPostsPerPage + 1) / postsPerPage);
+		return {
+			params: { page: String(page) },
+			props: { redirectTo: target <= 1 ? "/posts/" : `/posts/page/${target}/` },
+		};
+	});
 }) satisfies GetStaticPaths;
+
+const { redirectTo } = Astro.props as { redirectTo?: string };
+if (redirectTo) {
+	return Astro.redirect(redirectTo, 301);
+}
 
 const allPosts = await getAllPosts();
 const sortedPosts = allPosts.sort(collectionDateSort);
@@ -42,12 +57,14 @@ const start = (currentPage - 1) * MAX_POSTS_PER_PAGE;
 const pagePosts = sortedPosts.slice(start, start + MAX_POSTS_PER_PAGE);
 
 const meta = {
-	description: "Read my collection of posts and the things that interest me",
-	noindex: currentPage > 1,
-	title: "Posts",
+	description: `Solar guides and explainers from SolarCurrents, page ${currentPage} of ${totalPages}.`,
+	noindex: false,
+	title: `Posts, page ${currentPage}`,
 };
 
 const paginationProps = {
+	currentPage,
+	totalPages,
 	...(currentPage > 1 && {
 		prevUrl: {
 			text: "← Previous Page",
