@@ -50,3 +50,13 @@ Under [NEM 3.0](/posts/california-nem-3-vs-nem-2-solar-payback-math/) (technical
 Finally, check what's missing. A proposal should specify — or point you to a contract section that specifies — your right to cancel, any restocking or design fee if you do, and what happens if permitting or utility interconnection takes materially longer than promised. If none of that is addressed anywhere in the paperwork you're handed before signing, that's not neutral; it's a document written for one side.
 
 None of this means solar is a bad deal in 2026 — the underlying economics for many homeowners, especially with a well-sized battery under NEM 3.0 or a rate-escalation hedge in high-cost utility territory, still work. But "still works" is a conclusion you should reach after checking these specific lines against real numbers, not one you should take from a proposal's bottom-line savings figure.
+
+## More on solar leases and contracts
+
+This post is part of the [solar leases and contracts guide](/posts/solar-leases-and-contracts/). Related reading:
+
+- [Solar contract red flags: 12 questions to ask before you sign](/posts/the-12-question-checklist-before-you-sign-a-solar-contract/)
+- [How to get out of a solar lease](/posts/trapped-in-a-solar-lease-options-ranked-by-cost/)
+- [Solar lease buyout: how the price is set](/posts/solar-lease-buyout/)
+- [Selling a house with leased solar panels](/posts/selling-a-house-with-leased-solar-panels/)
+- [What to do when your solar installer goes dark](/posts/what-to-do-when-your-solar-installer-goes-dark/)

@@ -1,6 +1,6 @@
 ---
-title: "The 12-Question Checklist Before You Sign a Solar Contract"
-description: "12 solar contract clauses that actually cost buyers money — liens, escalators, arbitration waivers, warranty splits — that installer-vetting checklists skip."
+title: "Solar Contract Red Flags: 12 Questions to Ask Before You Sign"
+description: "A solar contract review checklist: 12 red flags that cost buyers money, from liens and escalators to arbitration waivers and warranty splits, that installer-vetting lists skip."
 faqs:
   - question: "What should I check before signing a solar contract?"
     answer: "Twelve clauses matter most: the FTC cancellation notice, any UCC-1 lien filing, the escalator rate and year-25 payment, whether you own the system (and claim the tax credit), the production guarantee, arbitration clauses, and how warranty responsibility is split."
@@ -9,7 +9,7 @@ faqs:
   - question: "What is a solar escalator and why does it matter?"
     answer: "A lease or PPA escalator is an annual payment increase, typically 1-3% with 2.9% common. Over a 25-year term a 2.9% escalator roughly doubles the payment, so always ask for the year-25 number in writing."
 publishDate: "3 September 2026"
-updatedDate: "3 September 2026"
+updatedDate: "5 December 2026"
 coverImage:
   src: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=2000"
   width: 2000
@@ -17,6 +17,8 @@ coverImage:
   alt: "Homeowner reviewing a solar contract document with a pen in hand"
 tags: ["solar contract", "consumer protection", "buying guide", "financing"]
 ---
+
+Use this as a solar contract review checklist. Each of the 12 questions below targets a red flag that costs buyers money after they sign. If you can't get a clear written answer to one, treat it as a reason to slow down.
 
 Most "questions to ask before going solar" lists are really about vetting the salesperson — how long has the company been in business, are they licensed, can they give references. Those questions matter, but they're answered before a contract ever reaches your kitchen table. The document itself contains a separate set of clauses that don't come up in the sales pitch and rarely get read line by line: cancellation windows, lien filings, escalator math, arbitration waivers, and warranty splits that determine who's actually on the hook when something goes wrong. These are the 12 questions the contract itself should answer — not the installer's talking points.
 
@@ -69,3 +71,13 @@ Some contracts front-load payment before permitting, interconnection approval, o
 Your system can't legally produce power for your home until your utility issues PTO, and that step is outside the installer's direct control — it depends on the utility's interconnection queue, which has stretched past 90 days in some jurisdictions in 2026. A contract with no PTO estimate, or one that doesn't distinguish "installation complete" from "system operating," leaves you with no benchmark for delay. Ask for a specific PTO estimate and whether there's any credit or penalty if the installer's own paperwork delays cause you to miss it.
 
 None of these questions are about whether the installer seems trustworthy in the sales meeting. They're about whether the document you're about to sign protects you after the truck leaves — because by the time a production shortfall, a lien on your title, or an installer bankruptcy actually happens, the contract is the only thing that decides what you're owed.
+
+## More on solar leases and contracts
+
+This post is part of the [solar leases and contracts guide](/posts/solar-leases-and-contracts/). Related reading:
+
+- [How to read a solar proposal line by line](/posts/how-to-read-a-solar-proposal-line-by-line/)
+- [How to get out of a solar lease](/posts/trapped-in-a-solar-lease-options-ranked-by-cost/)
+- [Solar lease buyout: how the price is set](/posts/solar-lease-buyout/)
+- [Selling a house with leased solar panels](/posts/selling-a-house-with-leased-solar-panels/)
+- [What to do when your solar installer goes dark](/posts/what-to-do-when-your-solar-installer-goes-dark/)

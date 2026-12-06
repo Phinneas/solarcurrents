@@ -65,3 +65,13 @@ Many solar loans and leases are backed by a UCC-1 financing statement filed agai
 Contact your equipment manufacturers directly and register as the system owner — this is the most durable protection you have. Search your state's UCC database for liens against your property. If your installer filed Chapter 7 or 11, track the case on PACER; bankruptcy courts set Proof of Claim deadlines that close permanently — Titan Solar's was March 11, 2025, and homeowners who missed it lost standing to claim anything. Contact Solar United Neighbors' Help Desk for a list of independent installers offering orphaned-system operations and maintenance service in your area. Keep paying your loan or lease on the original schedule regardless of what happened to the company that sold you the system — stopping payment doesn't cancel the debt, it just adds default risk on top of everything else. If you hit real resistance — a lender refusing to honor terms, a warranty claim wrongly denied — that's when a consumer-protection or bankruptcy attorney earns their fee, not before.
 
 Your system will likely keep producing electricity through all of this. The financial and paperwork mess is real, but it's a solvable one if you move on it before deadlines close rather than after.
+
+## More on solar leases and contracts
+
+This post is part of the [solar leases and contracts guide](/posts/solar-leases-and-contracts/). Related reading:
+
+- [How to read a solar proposal line by line](/posts/how-to-read-a-solar-proposal-line-by-line/)
+- [Solar contract red flags: 12 questions to ask before you sign](/posts/the-12-question-checklist-before-you-sign-a-solar-contract/)
+- [How to get out of a solar lease](/posts/trapped-in-a-solar-lease-options-ranked-by-cost/)
+- [Solar lease buyout: how the price is set](/posts/solar-lease-buyout/)
+- [Selling a house with leased solar panels](/posts/selling-a-house-with-leased-solar-panels/)
